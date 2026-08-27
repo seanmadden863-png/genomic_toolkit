@@ -21,7 +21,9 @@ def main(path):
             plus = fh.readline()
             qual = fh.readline().strip()
             # TODO: increment n (one record was read)
+            n+=1
             # TODO: add len(seq) to total_len
+          
             # TODO: add the sum of Phred scores of qual to total_qual
             #       (a Phred score is ord(char) - 33)
             # TODO: add len(qual) to total_qbases
