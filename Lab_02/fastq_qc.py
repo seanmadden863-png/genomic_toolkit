@@ -22,17 +22,17 @@ def main(path):
             qual = fh.readline().strip()
             # Incrementing the n total
             n+=1
-            # Added sequnce lenght to the total length 
+            # Added sequnce length to the total length 
             total_len += len(seq)
             # Sum of phred scores to total 
             total_qual += sum(ord(c) - 33 for c in qual)
             # Total bases together
             total_qbases += len(qual)
     print(f"reads: {n}")
-    # TODO: print "mean read length: X" with X = total_len / n, one decimal
+    #Printing the mean read lengths with the equation rounded to 1 decimal
     print(f"mean read length:{total_len/n:.1f}")
-    # TODO: print "mean quality (Phred): X" with X = total_qual / total_qbases, two decimals
-    print(f"")
+    #Printing the mean Phred quality rounded to 2 decimals
+    print(f"mean quality (Phred): {total_qual/total_qbases:.2f}")
 
 if __name__ == "__main__":
     main(sys.argv[1])
