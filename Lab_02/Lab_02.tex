@@ -1,0 +1,36 @@
+% Lab 02 --- FASTQ Read Quality Control
+\documentclass[aspectratio=169,11pt]{beamer}
+\input{../Private_Class_Common/preamble.tex}
+\shorttitle{Lab 02 -- FASTQ QC}
+\title{Lab 02: FASTQ Read Quality Control}
+\date{Thu, Aug 27, 2026}
+\begin{document}
+
+\coursetitleframe{Lab 02}{FASTQ Read Quality Control}{Thu, Aug 27, 2026 \quad$\cdot$\quad Mini-Project 02}
+
+\begin{frame}{The task}
+A colleague gives you raw reads and asks whether they look usable.
+\begin{itemize}
+  \item Complete \texttt{fastq\_qc.py} to report the \textbf{read count}, \textbf{mean read length}, and \textbf{mean Phred quality}.
+  \item A FASTQ record is four lines: \texttt{@id}, sequence, \texttt{+}, quality.
+  \item A Phred score is \texttt{ord(char) - 33}.
+\end{itemize}
+\begin{block}{}\texttt{python3 fastq\_qc.py data/reads.fastq}\end{block}
+\end{frame}
+
+\begin{frame}[fragile]{Tips}
+\begin{lstlisting}[language=Python]
+header = fh.readline()      # @id  (empty => end of file)
+seq    = fh.readline().strip()
+fh.readline()               # the '+' line
+qual   = fh.readline().strip()
+score  = sum(ord(c) - 33 for c in qual)
+\end{lstlisting}
+Keep running totals; divide at the end. Commit as you go (Git week!).
+\end{frame}
+
+
+
+\labsubmitframe{Lab_02}
+
+\end{document}
