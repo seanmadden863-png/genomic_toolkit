@@ -30,9 +30,9 @@ def main(path):
             total_qbases += len(qual)
     print(f"reads: {n}")
     # TODO: print "mean read length: X" with X = total_len / n, one decimal
-    print(f" ")
+    print(f"mean read length:{total_len/n:.1f}")
     # TODO: print "mean quality (Phred): X" with X = total_qual / total_qbases, two decimals
-    print(f" ")
+    print(f"")
 
 if __name__ == "__main__":
     main(sys.argv[1])
