@@ -23,7 +23,7 @@ def main(path):
             # Incrementing the n total
             n+=1
             # Added sequnce lenght to the total length 
-            total length += len(seq)
+            total_len += len(seq)
             # TODO: add the sum of Phred scores of qual to total_qual
             #       (a Phred score is ord(char) - 33)
             # TODO: add len(qual) to total_qbases
