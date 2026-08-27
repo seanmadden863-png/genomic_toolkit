@@ -26,7 +26,8 @@ def main(path):
             total_len += len(seq)
             # TODO: add the sum of Phred scores of qual to total_qual
             #       (a Phred score is ord(char) - 33)
-            # TODO: add len(qual) to total_qbases
+            total_qual += sum(ord(char) - 33 for char in qual)
+            # Added the total bases together
             total_qbases += len(qual)
     print(f"reads: {n}")
     # TODO: print "mean read length: X" with X = total_len / n, one decimal
