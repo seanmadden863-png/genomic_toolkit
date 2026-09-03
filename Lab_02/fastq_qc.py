@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""FASTQ read QC. Complete each TODO. Run: python3 fastq_qc.py data/reads.fastq
-
-A FASTQ record is four lines: @id, sequence, '+', quality. A Phred quality score
-is ord(char) - 33.
-"""
-import sys
-
 
 def main(path):
     n = 0
