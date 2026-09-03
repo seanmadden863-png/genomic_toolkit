@@ -19,11 +19,19 @@ def main(path):
     counts = Counter()
     with open(path) as fh:
         for line in fh:
-            # TODO: skip comment lines (start with '#') and blank lines
-            # TODO: split the line on tabs and take the feature type (index 2)
-            # TODO: add 1 to counts for that feature type
+            # Skips over comment lines and blank spaces
+            line.rstrip('\n')
+            if line.startswith('#'): 
+                continue
+            # Splits the lines up and gets rid of the tabs
+            fields = line.rstrip().split('\t')
+            # Adds 1 ot the counts for the gene
+            counts[fields[2]] += 1
             pass
-    # TODO: for each feature type in sorted(counts), print "type<TAB>count"
+    # Makes sure the feature types are organized tabbed downwards
+    for t in sorted(counts): 
+        print(t, counts[t], sep='\t')
+
 
 
 if __name__ == "__main__":
