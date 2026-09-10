@@ -34,20 +34,20 @@ def classify(ref, alt):    # This function determines the mutation type by class
     return kind
 
 
-def test_classify():               # This is a safety check to make sure that the known classifications work and do not crash the code
+def test_classify():    # This is a safety check to make sure that the known classifications work and do not crash the code
     assert classify('A', 'T') == 'SNP'
     assert classify('AT', 'A') == 'indel'
     assert classify('G', 'GTT') == 'indel'
     
 
 
-def main(path):            # This is the main function that keeps track of variables, skips blank spaces and # lines, updates the chromosome count, and evaluates and prints the SNPS and indels
+def main(path):     # This is the main function that keeps track of variables, skips blank spaces and # lines, updates the chromosome count, and evaluates and prints the SNPS and indels
     test_classify()                      # validates the helper before using it
     snps = indels = 0
     per_chrom = Counter()
     with open(path) as fh:
         for line in fh:
-            if line.startswith("#") or not line.strip():
+            if line.startswith("#") or not line.strip():       # skips the comment lines starting with # and removes the blank space lines
                 continue
             fields = line.rstrip("\n").split("\t")
             chrom, ref, alt = fields[0], fields[3], fields[4]
