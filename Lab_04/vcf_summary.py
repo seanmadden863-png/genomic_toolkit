@@ -33,7 +33,7 @@ def classify(ref, alt):    # This function determines the mutation type by class
     return kind
 
 
-def test_classify():    # This is a safety check to make sure that the known classifications work and do not crash the code
+def test_classify():    # This is a safety check to make sure that the known classifications work and do not crash the code as the test
     assert classify('A', 'T') == 'SNP'
     assert classify('AT', 'A') == 'indel'
     assert classify('G', 'GTT') == 'indel'
