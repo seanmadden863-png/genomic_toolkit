@@ -17,7 +17,7 @@ from collections import Counter
 #       If you did not, write "No AI used."
 # -----------------------------------------------------------------------------
 
- """Return 'SNP' if this is a single-base substitution, else 'indel'."""
+"""Return 'SNP' if this is a single-base substitution, else 'indel'."""
 
 def classify(ref, alt):
 
@@ -51,7 +51,8 @@ def main(path):
             chrom, ref, alt = fields[0], fields[3], fields[4]
             per_chrom[chrom] += 1
             # TODO: use classify(ref, alt) to increment snps or indels
-            if classify(ref, alt):
+            if classify(ref, alt) == 'SNP':
+            
                 snps += 1
             else:
                 indels += 1
