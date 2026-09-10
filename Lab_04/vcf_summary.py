@@ -12,30 +12,31 @@ import sys
 from collections import Counter
 
 # --- AI-use disclosure -------------------------------------------------------
-# I used Google Gemini 3.6 on thinking mode to 
+# I used Google Gemini 3.6 on thinking mode to check over the classify function to make sure my work made sense
 # TODO: If you used an AI tool, state which one, what you used it for, and your prompt(s).
 #       If you did not, write "No AI used."
 # -----------------------------------------------------------------------------
 
+ """Return 'SNP' if this is a single-base substitution, else 'indel'."""
 
 def classify(ref, alt):
-    """Return 'SNP' if this is a single-base substitution, else 'indel'."""
+
 
     # TODO: a SNP has len(ref) == 1 AND len(alt) == 1; otherwise it is an indel
+    # Classify whether it is a SNP or indel and return the information
     if len(ref)==1 and len(alt)==1:
         kind = 'SNP'
     else: 
-        Kind = 'indel'
+        kind = 'indel'
 
-
-    pass
+    return kind
 
 
 def test_classify():
-    # TODO: assert classify('A', 'T') == 'SNP'
-    # TODO: assert classify('AT', 'A') == 'indel'
-    # TODO: assert classify('G', 'GTT') == 'indel'
-    pass
+    assert classify('A', 'T') == 'SNP'
+    assert classify('AT', 'A') == 'indel'
+    assert classify('G', 'GTT') == 'indel'
+    
 
 
 def main(path):
@@ -50,6 +51,10 @@ def main(path):
             chrom, ref, alt = fields[0], fields[3], fields[4]
             per_chrom[chrom] += 1
             # TODO: use classify(ref, alt) to increment snps or indels
+            if classify(ref, alt):
+                snps += 1
+            else:
+                indels += 1
     
     
 
