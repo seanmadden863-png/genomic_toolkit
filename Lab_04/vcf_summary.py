@@ -2,27 +2,26 @@
 
 
 """
-VCF variant summary. Complete each TODO. Run: python3 vcf_summary.py data/variants.vcf
+VCF Variant Summary and Classification
+
 This script reads a VCF(Variant Call Format) file , and classifys the mutation variants data as either 
-SNP or indel, and keeps track of the number of each.
+SNP or indel, and keeps track of the number of each. Part of the program is to use 
+Return 'SNP' if this is a single-base substitution, else 'indel' to classify the SNP or indel's
+
+--- AI-use disclosure -------------------------------------------------------
+I used Google Gemini 3.6 on thinking mode to check over the classify function to make sure my work made sense and executed.
+
+I also used the AI to help me find the code for 'if classify(ref, alt) == 'SNP':' as I was unsure what to call on for the function
+The other thing I used AI for was to check over the entire document at once and explain each function to me
+
+The prompts I used were: 'check over this function to make sure that the code makes sense and will run','' I am counting SNPS and indels
+in this function, what would I call and set equal to the 'SNP' to make it count both the SNPS and indels?' and 'check over the entire document
+and give me an explanation for each one of the functions?'
+-----------------------------------------------------------------------------
 
 """
 import sys
 from collections import Counter
-
-# --- AI-use disclosure -------------------------------------------------------
-# I used Google Gemini 3.6 on thinking mode to check over the classify function to make sure my work made sense and executed.
-
-# I also used the AI to help me find the code for 'if classify(ref, alt) == 'SNP':' as I was unsure what to call on for the function
-# The other thing I used AI for was to check over the entire document at once and explain each function to me
-
-# The prompts I used were: 'check over this function to make sure that the code makes sense and will run','' I am counting SNPS and indels
-# in this function, what would I call and set equal to the 'SNP' to make it count both the SNPS and indels?' and 'check over the entire document
-# and give me an explanation for each one of the functions?'
-# -----------------------------------------------------------------------------
-
-"""Return 'SNP' if this is a single-base substitution, else 'indel'."""
-
 
 def classify(ref, alt):    # This function determines the mutation type by classifying as SNP or indel
     # Used to classify either a SNP or indel and return information
