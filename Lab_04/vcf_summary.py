@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""VCF variant summary. Complete each TODO. Run: python3 vcf_summary.py data/variants.vcf
+
+
+"""
+VCF variant summary. Complete each TODO. Run: python3 vcf_summary.py data/variants.vcf
+This script reads a VCF(Virtual Contact File), and 
 
 You may use an AI assistant to help. If you do, you MUST fill in the disclosure below,
 and you are responsible for the correctness of the code -- so complete the self-test too.
@@ -8,6 +12,7 @@ import sys
 from collections import Counter
 
 # --- AI-use disclosure -------------------------------------------------------
+# I used Google Gemini 3.6 on thinking mode to 
 # TODO: If you used an AI tool, state which one, what you used it for, and your prompt(s).
 #       If you did not, write "No AI used."
 # -----------------------------------------------------------------------------
@@ -15,7 +20,14 @@ from collections import Counter
 
 def classify(ref, alt):
     """Return 'SNP' if this is a single-base substitution, else 'indel'."""
+
     # TODO: a SNP has len(ref) == 1 AND len(alt) == 1; otherwise it is an indel
+    if len(ref)==1 and len(alt)==1:
+        kind = 'SNP'
+    else: 
+        Kind = 'indel'
+
+
     pass
 
 
@@ -38,6 +50,10 @@ def main(path):
             chrom, ref, alt = fields[0], fields[3], fields[4]
             per_chrom[chrom] += 1
             # TODO: use classify(ref, alt) to increment snps or indels
+    
+    
+
+
     print(f"SNPs: {snps}")
     print(f"indels: {indels}")
     print("variants per chromosome:")
