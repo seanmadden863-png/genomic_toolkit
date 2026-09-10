@@ -12,7 +12,11 @@ import sys
 from collections import Counter
 
 # --- AI-use disclosure -------------------------------------------------------
-# I used Google Gemini 3.6 on thinking mode to check over the classify function to make sure my work made sense
+# I used Google Gemini 3.6 on thinking mode to check over the classify function to make sure my work made sense and executed.
+# I also used the AI to help me find the code for 'if classify(ref, alt) == 'SNP':' as I was unsure what to call on for the function
+# The prompts I used were: 'check over this function to make sure that the code makes sense and will run', and 'I am counting SNPS and indels
+# in this function, what would I call and set equal to the 'SNP' to make it count both the SNPS and indels?''
+
 # TODO: If you used an AI tool, state which one, what you used it for, and your prompt(s).
 #       If you did not, write "No AI used."
 # -----------------------------------------------------------------------------
@@ -52,7 +56,7 @@ def main(path):
             per_chrom[chrom] += 1
             # TODO: use classify(ref, alt) to increment snps or indels
             if classify(ref, alt) == 'SNP':
-            
+
                 snps += 1
             else:
                 indels += 1
@@ -66,6 +70,6 @@ def main(path):
     for chrom in sorted(per_chrom):
         print(f"  {chrom}\t{per_chrom[chrom]}")
 
-
-if __name__ == "__main__":
+# Execute main with the first line argument as the file path
+if __name__ == "__main__":            
     main(sys.argv[1])
