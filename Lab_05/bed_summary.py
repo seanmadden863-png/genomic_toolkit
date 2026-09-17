@@ -42,3 +42,4 @@ def summarize(path: str) -> tuple[int, int]:
 
 
 
+summarize(sys.argv[1])
