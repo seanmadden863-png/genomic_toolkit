@@ -30,6 +30,7 @@ def summarize(path: str) -> tuple[int, int]:
         for line in file:
             if line.strip()=='':
                 continue
+            p = line.split()
 def go(f):
     x=open(f); n=0; t=0
     for l in x:
