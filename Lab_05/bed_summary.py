@@ -28,7 +28,6 @@ def summarize(path: str) -> tuple[int, int]:
     """Go through BED file and compute total interval count and base pairs."""
     interval_count = 0
     total_bp = 0
-
     with open(path) as file:
         for line in file:
             if line.strip()=='':
@@ -36,9 +35,14 @@ def summarize(path: str) -> tuple[int, int]:
             parts = line.split()
             interval_count += 1
             total_bp += interval_length(int(parts[1]), int(parts[2]))
+    return interval_count, total_bp
+
+def main():
+    interval_count, total_bp = summarize(sys.argv[1])
     print('intervals: '+str(interval_count))
     print('total covered bp: '+str(total_bp))
-    return interval_count, total_bp
-    
-summarize(sys.argv[1])
+
+if __name__ == "__main__":            
+    main()
+
 
