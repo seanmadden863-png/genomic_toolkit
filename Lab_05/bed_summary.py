@@ -38,15 +38,5 @@ def summarize(path: str) -> tuple[int, int]:
 
 
 
-def go(f):
-    x=open(f); n=0; t=0
-    for l in x:
-        if l.strip()=='':continue
-        p=l.split()
-        n=n+1
-        t=t+(int(p[2])-int(p[1]))
-    print('intervals: '+str(n))
-    print('total covered bp: '+str(t))
-
 
 go(sys.argv[1])
