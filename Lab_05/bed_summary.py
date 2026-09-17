@@ -27,6 +27,7 @@ def summarize(path: str) -> tuple[int, int]:
     total_bp = 0
 
     with open(file_path) as file_path:
+        for line in file:
 def go(f):
     x=open(f); n=0; t=0
     for l in x:
