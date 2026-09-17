@@ -2,13 +2,9 @@
 
 
 """
-# LAB 05: this script WORKS but is messy. REFACTOR it into clean, type-hinted Python
-# without changing what it prints:
-#   - add type hints to the functions,
-#   - use meaningful variable names,
-#   - split the work into small, single-purpose functions,
-#   - add a module docstring and a comment on the non-obvious line.
-# A BED interval is 0-based half-open, so its length is (end - start).
+Summary for interval coutns and total base pair counts using a BED file:
+
+This script reads a BED file and counts the number of intervals and computes the total number of base pairs
 
 --- AI-use disclosure -------------------------------------------------------
 I used Google Gemini 3.6 on thinking mode to help with the for loop part of the summarize function
