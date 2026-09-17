@@ -7,8 +7,12 @@ Summary for interval coutns and total base pair counts using a BED file:
 This script reads a BED file and counts the number of intervals and computes the total number of base pairs
 
 --- AI-use disclosure -------------------------------------------------------
+I used Google Gemini 3.6 on thinking mode to help with the for loop part of the summarize function, and to check over the code to make sure I did not miss 
+any easy to see fixes.
 
 The prompts I used were: "Copy and pasted the old code" Hey Gemini I attached some code that I want to change to more readable code usign type hints
+what would I change the variable names to that would make sense? and "Hey gemini this is the finished project I have for the code from ealrier, what needs to be fixed and 
+does this run the same as "Copy and pasted old code"
 
 -----------------------------------------------------------------------------
 
@@ -27,9 +31,9 @@ def summarize(path: str) -> tuple[int, int]:
         for line in file:
             if line.strip()=='':
                 continue
-            p = line.split()
+            parts = line.split()
             interval_count += 1
-            total_bp += interval_length(int(p[1]), int(p[2]))
+            total_bp += interval_length(int(parts[1]), int(parts[2]))
     print('intervals: '+str(interval_count))
     print('total covered bp: '+str(total_bp))
     return interval_count, total_bp
