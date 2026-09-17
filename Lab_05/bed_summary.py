@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+
+
+"""
 # LAB 05: this script WORKS but is messy. REFACTOR it into clean, type-hinted Python
 # without changing what it prints:
 #   - add type hints to the functions,
@@ -6,11 +9,23 @@
 #   - split the work into small, single-purpose functions,
 #   - add a module docstring and a comment on the non-obvious line.
 # A BED interval is 0-based half-open, so its length is (end - start).
+
+--- AI-use disclosure -------------------------------------------------------
+I used Google Gemini 3.6 on thinking mode
+
+-----------------------------------------------------------------------------
+
+"""
+
 import sys
 
 def interval_length(start: int, end: int) -> int:
     return end - start
-    
+
+def summarize(path: str) -> tuple[int, int]:
+    interval_count = 0
+    total_bp = 0
+
 def go(f):
     x=open(f); n=0; t=0
     for l in x:
