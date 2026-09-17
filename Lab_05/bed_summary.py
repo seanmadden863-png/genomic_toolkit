@@ -2,7 +2,7 @@
 
 
 """
-Summary for interval coutns and total base pair counts using a BED file:
+Summary for interval counts and total base pair counts using a BED file:
 
 This script reads a BED file and counts the number of intervals and computes the total number of base pairs
 
@@ -21,9 +21,11 @@ does this run the same as "Copy and pasted old code"
 import sys
 
 def interval_length(start: int, end: int) -> int:
-    return end - start
+    """Calculate the length of a single genomic interval."""
+    return end - start          # BED intervals use 0-based half-open indexing, so length is end - start
 
 def summarize(path: str) -> tuple[int, int]:
+    """Go through BED file and compute total interval count and base pairs."""
     interval_count = 0
     total_bp = 0
 
@@ -37,8 +39,6 @@ def summarize(path: str) -> tuple[int, int]:
     print('intervals: '+str(interval_count))
     print('total covered bp: '+str(total_bp))
     return interval_count, total_bp
-
-
-
-
+    
 summarize(sys.argv[1])
+
