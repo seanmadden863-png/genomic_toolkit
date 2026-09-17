@@ -29,13 +29,13 @@ def summarize(path: str) -> tuple[int, int]:
     interval_count = 0
     total_bp = 0
 
-    with open(file_path) as file_path:
+    with open(path) as file:
         for line in file:
             if line.strip()=='':
                 continue
             p = line.split()
             interval_count += 1
-            total_bp += interval_length(int(p[2])-int(p[1]))
+            total_bp += interval_length(int(p[2]), int(p[1]))
         print('intervals: '+str(interval_count))
         print('total covered bp: '+str(total_bp))
 
