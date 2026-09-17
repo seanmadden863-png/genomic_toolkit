@@ -33,6 +33,11 @@ def summarize(path: str) -> tuple[int, int]:
             p = line.split()
             interval_count += 1
             total_bp += interval_length(int(p[2])-int(p[1]))
+        print('intervals: '+str(interval_count))
+        print('total covered bp: '+str(total_bp))
+
+
+
 def go(f):
     x=open(f); n=0; t=0
     for l in x:
