@@ -28,6 +28,8 @@ def summarize(path: str) -> tuple[int, int]:
 
     with open(file_path) as file_path:
         for line in file:
+            if line.strip()=='':
+                continue
 def go(f):
     x=open(f); n=0; t=0
     for l in x:
