@@ -31,6 +31,7 @@ def summarize(path: str) -> tuple[int, int]:
             if line.strip()=='':
                 continue
             p = line.split()
+            interval_count += 1
 def go(f):
     x=open(f); n=0; t=0
     for l in x:
