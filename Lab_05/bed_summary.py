@@ -11,7 +11,10 @@
 # A BED interval is 0-based half-open, so its length is (end - start).
 
 --- AI-use disclosure -------------------------------------------------------
-I used Google Gemini 3.6 on thinking mode
+I used Google Gemini 3.6 on thinking mode to help with the for loop part of the summarize function
+
+The prompts I used were: "Copy and pasted the old code" Hey Gemini I attached some code that I want to change to more readable code usign type hints
+what would I change the variable names to that would make sense?
 
 -----------------------------------------------------------------------------
 
