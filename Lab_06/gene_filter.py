@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """
 Gene Table filtering with comprehensions using a CSV file
+
+--- AI-use disclosure -------------------------------------------------------
+I used Google Gemini 3.6 on thinking mode to help with the for loop part of the summarize function, and to check over the code to make sure I did not miss 
+any easy to see fixes.
+
+The prompts I used were: 
+-----------------------------------------------------------------------------
 """
 import csv
 import sys
