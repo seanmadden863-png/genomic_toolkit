@@ -9,7 +9,7 @@ import sys
 def main(path):
     with open(path) as fh:
         rows = list(csv.DictReader(open(path)))
-    # TODO: gc_rich = list of rows where float(row["gc"]) > 0.5   (a comprehension)
+    """Go through the csv file and count, sort, name and average the lengths for GC bases """
     gc_rich = [r for r in rows if float(r['gc']) > 0.5]
     # TODO: names = sorted list of the "gene" values in gc_rich   (a comprehension)
     names = sorted(r['gene']for r in gc_rich)
