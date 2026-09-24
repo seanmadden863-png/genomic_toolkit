@@ -8,7 +8,6 @@ import sys
 
 def main(path):
     with open(path) as fh:
-        rows = list(csv.DictReader(fh))
     # TODO: gc_rich = list of rows where float(row["gc"]) > 0.5   (a comprehension)
     gc_rich =
     # TODO: names = sorted list of the "gene" values in gc_rich   (a comprehension)
