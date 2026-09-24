@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Filter a gene table with comprehensions. Complete each TODO.
-Run: python3 gene_filter.py data/genes.csv
+"""
+Gene Table filtering with comprehensions using a CSV file
 """
 import csv
 import sys
