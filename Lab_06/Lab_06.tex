@@ -1,0 +1,34 @@
+% Lab 06 --- Filtering a Gene Table with Comprehensions
+\documentclass[aspectratio=169,11pt]{beamer}
+\input{../Private_Class_Common/preamble.tex}
+\shorttitle{Lab 06 -- CSV comprehensions}
+\title{Lab 06: Filtering a Gene Table with Comprehensions}
+\date{Thu, Sep 24, 2026}
+\begin{document}
+
+\coursetitleframe{Lab 06}{Filtering a Gene Table with Comprehensions}{Thu, Sep 24, 2026 \quad$\cdot$\quad Mini-Project 06}
+
+\begin{frame}{The task}
+A gene table (CSV) needs filtering.
+\begin{itemize}
+  \item Use \textbf{comprehensions} to list the \textbf{GC-rich} genes (gc $>$ 0.5), sorted.
+  \item Report the \textbf{mean length} of those genes.
+  \item Read it with \texttt{csv.DictReader}; convert strings to numbers.
+\end{itemize}
+\begin{block}{}\texttt{python3 gene\_filter.py data/genes.csv}\end{block}
+\end{frame}
+
+\begin{frame}[fragile]{Tips}
+\begin{lstlisting}[language=Python]
+rows = list(csv.DictReader(open(path)))
+rich = [r for r in rows if float(r['gc']) > 0.5]
+names = sorted(r['gene'] for r in rich)
+mean = sum(int(r['length']) for r in rich) / len(rich)
+\end{lstlisting}
+\end{frame}
+
+
+
+\labsubmitframe{Lab_06}
+
+\end{document}

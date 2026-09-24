@@ -38,6 +38,7 @@ def summarize(path: str) -> tuple[int, int]:
     return interval_count, total_bp
 
 def main():
+    """Display summary output"""
     interval_count, total_bp = summarize(sys.argv[1])
     print('intervals: '+str(interval_count))
     print('total covered bp: '+str(total_bp))
