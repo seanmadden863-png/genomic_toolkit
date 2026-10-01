@@ -2,6 +2,15 @@
 """
 Parse a FASTA into SequenceRecord objects and report per-record stats.
 
+
+--- AI-use disclosure -------------------------------------------------------
+I used Google Gemini 3.6 on thinking mode to help with checking over my code and catching a small typo bug
+
+The prompts I used were: "Hey gemini here is some code I wrote for my class I have attached, are there any errors or problems with the code, the output 
+matches what im looking for"
+-----------------------------------------------------------------------------
+
+
 """
 import sys
 
