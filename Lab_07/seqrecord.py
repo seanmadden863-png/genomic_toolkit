@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Parse a FASTA into SequenceRecord objects and report per-record stats.
-Complete each TODO. Run: python3 seqrecord.py data/sequences.fasta
+"""
+Parse a FASTA into SequenceRecord objects and report per-record stats.
+
 """
 import sys
 
