@@ -21,6 +21,10 @@ class SequenceRecord:
         """Stores the identifier as well making sequence in uppercase"""
         self.identifier = identifier
         self.seq = seq.upper()
+
+        illegal_base = set(self.seq) - set('ATCG')
+        if illegal_base:
+            raise ValueError(f"Illegal Bases: {sorted(illegal_base)}")
         
 
     def __len__(self):
