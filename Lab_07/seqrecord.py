@@ -32,7 +32,7 @@ class SequenceRecord:
         return len(self.seq) 
 
     def gc_content(self):
-        # TODO: return the fraction of G or C bases in the stored sequence
+        """Return ratio of G and C bases for the sequence, checking for 0"""
         if not self.seq:
             return 0.0
         return sum(b in 'GC' for b in self.seq) / len(self.seq)
