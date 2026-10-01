@@ -16,6 +16,7 @@ import sys
 
 
 class SequenceRecord:
+    """Class for a FASTA sequence record that has an identifier and a sequence"""
     def __init__(self, identifier, seq):
         # TODO: store identifier on self, and store seq uppercased on self
         self.identifier = identifier
