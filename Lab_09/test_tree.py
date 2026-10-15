@@ -10,3 +10,5 @@ def test_four_tips():
     assert count_tips("((A,B),(C,D));") == 4
 def test_three_tips():
     assert count_tips("(A,(B,C));") == 3
+def test_single_tip():
+    assert count_tips("A;") == 1
