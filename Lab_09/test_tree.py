@@ -12,3 +12,5 @@ def test_three_tips():
     assert count_tips("(A,(B,C));") == 3
 def test_single_tip():
     assert count_tips("A;") == 1
+def custom_tree_tips():
+    assert count_tips("(((Sean,Madden),Test),With, 5);")
