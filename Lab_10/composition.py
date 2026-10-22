@@ -1,6 +1,16 @@
 #!/usr/bin/env python3
 """Nucleotide composition across all sequences in a FASTA, using NumPy.
 Complete each TODO. Run: python3 composition.py data/sequences.fasta
+
+
+--- AI-use disclosure -------------------------------------------------------
+I used Google Gemini 3.6 on thinking mode to help with checking over my code and to help write the docstrings
+
+The prompts I used were: "Hey gemini here is some code I wrote for lab, I have attached the rubric, could you help check over the code, and also
+can you help me with the docstrings for each function.
+-----------------------------------------------------------------------------
+
+
 """
 import sys
 import numpy as np
