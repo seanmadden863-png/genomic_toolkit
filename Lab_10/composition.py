@@ -23,6 +23,7 @@ def main(path):
         count = int(np.sum(arr == base)) 
         print(f"{base} : {count}")
 
+    gc = np.isin(arr, ["G","C"]).mean()
 
 
 if __name__ == "__main__":
