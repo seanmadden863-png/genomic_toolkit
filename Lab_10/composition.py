@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""Nucleotide composition across all sequences in a FASTA, using NumPy.
+Complete each TODO. Run: python3 composition.py data/sequences.fasta
+"""
+import sys
+import numpy as np
+
+
+def read_bases(path):
+    """Return a list of all sequence characters (headers removed, uppercased)."""
+    bases = []
+    with open(path) as fh:
+        for line in fh:
+            if not line.startswith(">"):
+                bases.extend(line.strip().upper())
+    return bases
+
+
+def main(path):
+    arr = np.array(read_bases(path))
+    for base in "ACGT":
+
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
