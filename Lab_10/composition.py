@@ -21,6 +21,7 @@ def main(path):
     for base in "ACGT":
         # TODO: print "base: count" where count = number of elements of arr equal to base
         count = int(np.sum(arr == base)) 
+        print(f"{base} : {count}")
 
 
 
