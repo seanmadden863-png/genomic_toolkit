@@ -24,6 +24,7 @@ def main(path):
         print(f"{base} : {count}")
 
     gc = np.isin(arr, ["G","C"]).mean()
+    print(f"GC fraction: {gc:.2f}")
 
 
 if __name__ == "__main__":
