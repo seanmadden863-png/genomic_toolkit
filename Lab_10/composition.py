@@ -30,11 +30,9 @@ def main(path):
     """Print base counts and print the average fraction of the GC content using NumPy"""
     arr = np.array(read_bases(path))
     for base in "ACGT":
-        count = int(np.sum(arr == base)) 
+        count = int(np.sum(arr == base))
         per = (count / len(arr)) * 100
         print(f"{base}: {count} ({per:.1f}%)")
-        
-
     gc = np.isin(arr, ["G","C"]).mean()
     print(f"GC fraction: {gc:.2f}")
 
