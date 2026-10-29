@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Per-column conservation of a PHYLIP alignment, using NumPy.
-Complete each TODO. Run: python3 conservation.py data/alignment.phy
+"""
+Calculates statistics, matrix dimensions, column count, and positioms of variables in columns using NumPy with a PHYLIP file
+
+
 """
 import sys
 import numpy as np
