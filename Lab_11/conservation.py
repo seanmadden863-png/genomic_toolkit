@@ -31,6 +31,7 @@ def main(path):
     #       (np.where(cons < 1.0)[0] + 1, then .tolist())
     variable =
     cons = (mat == mat[0]).mean(axis=0)
+    conserved = int((cons == 1.0).sum())
     print(f"alignment: {n} sequences x {cols} columns")
     print(f"fully conserved columns: {conserved}")
     print(f"variable columns (1-based): {variable}")
