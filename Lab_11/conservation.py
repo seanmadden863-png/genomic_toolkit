@@ -30,6 +30,7 @@ def main(path):
     # TODO: variable = 1-based positions where cons < 1.0
     #       (np.where(cons < 1.0)[0] + 1, then .tolist())
     variable =
+    cons = (mat == mat[0]).mean(axis=0)
     print(f"alignment: {n} sequences x {cols} columns")
     print(f"fully conserved columns: {conserved}")
     print(f"variable columns (1-based): {variable}")
