@@ -20,6 +20,7 @@ def read_phylip(path):
 
 
 def main(path):
+    """Compute and display per column for PHYLIP"""
     mat = np.array(read_phylip(path))
     n, cols = mat.shape
 
