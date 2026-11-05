@@ -30,6 +30,7 @@ def main(path):
     conserved = int((cons == 1.0).sum())
     variable = (np.where(cons < 1.0)[0] + 1).tolist()
 
+
     print(f"alignment: {n} sequences x {cols} columns")
     print(f"fully conserved columns: {conserved}")
     print(f"variable columns (1-based): {variable}")
