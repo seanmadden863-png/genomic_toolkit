@@ -14,6 +14,12 @@ import matplotlib.pyplot as plt
 def main(path):
     df = pd.read_csv(path)
     sig = df["padj"] < 0.05
+    fig, ax = plt.subplots()
+    ax.scatter(df.loc[~sig, "log2fc"], df.loc[~sig, "neglog10p"], s=3,  color="gray", label="ns")
+    ax.scatter(df.loc[sig, "log2fc"], df.loc[sig, "neglog10p"], s=4, color="crimson", label="significant")
+    ax.set_xlabel("log2 fold change")
+    ax.set_ylabel("-log10(p)")
+    ax.legend()
 
 
 if __name__ == "__main__":
