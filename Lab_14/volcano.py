@@ -13,6 +13,7 @@ import matplotlib.pyplot as plt
 
 def main(path):
     df = pd.read_csv(path)
+    sig = df["padj"] < 0.05
 
 
 if __name__ == "__main__":
