@@ -1,3 +1,0 @@
-alignment: 4 sequences x 8 columns
-fully conserved columns: 7
-variable columns (1-based): [8]

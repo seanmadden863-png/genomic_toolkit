@@ -1,3 +1,0 @@
-organism: Escherichia coli
-CDS features: 2
-tree taxa: 4
