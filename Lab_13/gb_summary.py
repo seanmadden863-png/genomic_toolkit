@@ -16,6 +16,8 @@ def main(gb_path, tree_path):
     record = SeqIO.read(gb_path, "genbank")
     organism = record.annotations['organism']
     cds = [f for f in record.features if f.type == 'CDS']
+    print(f"organism: {organism}")
+    print(f"CDS features: {len(cds)}")
 
 
 if __name__ == "__main__":
