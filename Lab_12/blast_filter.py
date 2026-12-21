@@ -12,6 +12,7 @@ def main(path):
     """Reads and filters a tab serpated value with an E-Value for each one """
     cols = ["query", "subject", "evalue", "pident"]
     hits = pd.read_csv(path, sep='\t', names=cols)
+    sig = hits[hits['evalue'] < 1e-5]
 
 
 if __name__ == "__main__":
