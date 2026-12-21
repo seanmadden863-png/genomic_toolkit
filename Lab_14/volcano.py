@@ -21,6 +21,8 @@ def main(path):
     ax.set_ylabel("-log10(p)")
     ax.legend()
     fig.savefig("volcano.png", dpi=300)
+    print(f"significant genes: {int(sig.sum())}")
+    print("saved volcano.png")
 
 
 if __name__ == "__main__":
