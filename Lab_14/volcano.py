@@ -11,6 +11,7 @@ matplotlib.use("Agg")               # save to a file without a display
 import matplotlib.pyplot as plt
 
 
+def main(path):
 
 
 if __name__ == "__main__":
