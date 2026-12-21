@@ -20,6 +20,7 @@ def main(path):
     ax.set_xlabel("log2 fold change")
     ax.set_ylabel("-log10(p)")
     ax.legend()
+    fig.savefig("volcano.png", dpi=300)
 
 
 if __name__ == "__main__":
