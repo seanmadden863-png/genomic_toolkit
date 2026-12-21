@@ -12,6 +12,7 @@ from Bio import SeqIO, Phylo
 
 
 def main(gb_path, tree_path):
+    """# Parse GenBank record using Bio.SeqIO and parse Nexus tree"""
 
 
 if __name__ == "__main__":
