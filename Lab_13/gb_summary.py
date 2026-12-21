@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""
+Biopython: summarize a GenBank record and count taxa in a Nexus tree.
+
+- Bio.SeqIO handles the GenBank (.gb) format.
+- Bio.Phylo handles the Nexus (.nex) phylogenetic tree format.
+
+Run: python3 gb_summary.py data/sample.gb data/tree.nex
+"""
+import sys
+from Bio import SeqIO, Phylo
+
+
+def main(gb_path, tree_path):
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])
