@@ -10,6 +10,7 @@ import pandas as pd
 
 def main(path):
     """Reads and filters a tab serpated value with an E-Value for each one """
+    cols = ["query", "subject", "evalue", "pident"]
 
 
 if __name__ == "__main__":
