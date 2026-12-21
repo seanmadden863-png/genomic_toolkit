@@ -12,6 +12,7 @@ import matplotlib.pyplot as plt
 
 
 def main(path):
+    df = pd.read_csv(path)
 
 
 if __name__ == "__main__":
