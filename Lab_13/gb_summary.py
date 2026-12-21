@@ -18,6 +18,9 @@ def main(gb_path, tree_path):
     cds = [f for f in record.features if f.type == 'CDS']
     print(f"organism: {organism}")
     print(f"CDS features: {len(cds)}")
+    tree = Phylo.read(tree_path, "nexus")
+    taxa = tree.count_terminals()
+    print(f"tree taxa: {taxa}")
 
 
 if __name__ == "__main__":
