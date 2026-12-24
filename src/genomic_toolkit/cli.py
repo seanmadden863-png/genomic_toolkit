@@ -8,7 +8,6 @@ def main():
         description="Modular bioinformatics CLI for parsing and summarizing genomic formats",
     )
     parser.add_argument("--version", action="version", version="genomic-toolkit 0.1.0")
-    parser.parse_args()
 
     subparsers = parser.add_subparsers(dest="command", required=True)
 
