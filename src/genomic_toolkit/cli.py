@@ -16,5 +16,8 @@ def main():
     vcf_parser = subparsers.add_parser("vcf-summary", help="Summarize variants in a VCF file")
     vcf_parser.add_argument("path", help="Path to input VCF file")
 
+    # bed-summary subcommand
+    bed_parser = subparsers.add_parser("bed-summary", help="Summarize intervals in a BED file")
+    bed_parser.add_argument("path", help="Path to input BED file")
 if __name__ == "__main__":
     main()
