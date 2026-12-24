@@ -1,7 +1,10 @@
-This is the repostiory for various projects in Bioinformatics, involving DNA sequence analysis as well as Pseudocode techniques and pipelines
+# genomic_toolkit
+
+![Tests](https://github.com/seanmadden863-png/genomic_toolkit/actions/workflows/tests.yml/badge.svg)
+
 A modular, lightweight Python toolkit for parsing, summarizing, and visualizing core bioinformatics file formats—designed with **FAIR** (Findable, Accessible, Interoperable, Reusable) software and data principles in mind.
 
-![Volcano Plot Output](volcano_plot/volcano.png)
+![Volcano Plot Output](sample_data/volcano.png)
 
 # Overview
 
