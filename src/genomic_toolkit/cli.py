@@ -1,0 +1,12 @@
+import argparse
+
+def main():
+    parser = argparse.ArgumentParser(
+        prog="genomic-toolkit",
+        description="Modular bioinformatics CLI for parsing and summarizing genomic formats",
+    )
+    parser.add_argument("--version", action="version", version="genomic-toolkit 0.1.0")
+    parser.parse_args()
+
+if __name__ == "__main__":
+    main()
