@@ -45,5 +45,17 @@ Each module operates as a standalone utility for a standard biological data form
 
 # Installation
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/genomic_toolkit.git
+git clone https://github.com/seanmadden863-png/genomic_toolkit.git
 cd genomic_toolkit
+pip install -e .
+```
+
+## Docker
+
+Build and run the CLI in an isolated container:
+
+```bash
+docker build -t genomic-toolkit .
+docker run --rm genomic-toolkit --help
+```
+
