@@ -11,3 +11,14 @@ def test_bed_summarize():
     count, total_bp = bed_summary.summarize("sample_data/regions.bed")
     assert count == 4
     assert total_bp == 1750
+
+
+def test_cli_vcf_summary():
+    result = subprocess.run(
+        ["genomic-toolkit", "vcf-summary", "sample_data/variants.vcf"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert "SNPs: 3" in result.stdout
+    assert "indels: 2" in result.stdout
