@@ -19,5 +19,10 @@ def main():
     # bed-summary subcommand
     bed_parser = subparsers.add_parser("bed-summary", help="Summarize intervals in a BED file")
     bed_parser.add_argument("path", help="Path to input BED file")
+
+    # fastq-qc subcommand
+    fastq_parser = subparsers.add_parser("fastq-qc", help="Run quality control on a FASTQ file")
+    fastq_parser.add_argument("path", help="Path to input FASTQ file")
+
 if __name__ == "__main__":
     main()
