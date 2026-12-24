@@ -1,7 +1,7 @@
 """Tests for tree_tools.count_tips.
 Run with:   python3 test_tree.py      (or: pytest -q)
 """
-from tree_tools import count_tips
+from genomic_toolkit.tree_tools import count_tips
 
 
 def test_two_tips():
