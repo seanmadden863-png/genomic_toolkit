@@ -24,5 +24,17 @@ def main():
     fastq_parser = subparsers.add_parser("fastq-qc", help="Run quality control on a FASTQ file")
     fastq_parser.add_argument("path", help="Path to input FASTQ file")
 
+    args = parser.parse_args()
+
+    if args.command == "vcf-summary":
+        vcf_summary.main(args.path)
+    elif args.command == "bed-summary":
+        count, total_bp = bed_summary.summarize(args.path)
+        print(f"Intervals: {count}")
+        print(f"Total bp:  {total_bp}")
+    elif args.command == "fastq-qc":
+        fastq_qc.main(args.path)
+
+
 if __name__ == "__main__":
     main()
