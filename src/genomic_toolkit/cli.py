@@ -12,6 +12,9 @@ def main():
 
     subparsers = parser.add_subparsers(dest="command", required=True)
 
+    # vcf-summary subcommand
+    vcf_parser = subparsers.add_parser("vcf-summary", help="Summarize variants in a VCF file")
+    vcf_parser.add_argument("path", help="Path to input VCF file")
 
 if __name__ == "__main__":
     main()
