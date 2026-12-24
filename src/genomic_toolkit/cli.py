@@ -1,4 +1,6 @@
 import argparse
+from genomic_toolkit import vcf_summary, bed_summary, fastq_qc
+
 
 def main():
     parser = argparse.ArgumentParser(
